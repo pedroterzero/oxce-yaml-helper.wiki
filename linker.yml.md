@@ -21,6 +21,6 @@ config:
 
 Name the file `linker.yml` and drop it in the mod 'root' folder, i.e. the same folder as `metadata.yml`.
 
-When making any changes to it, make sure to reload vscode for the changes to take effect.
-
-**Attention: if there's a syntax problem, it will not work at all. Try using a linter (like http://www.yamllint.com/) to see if your YAML is correct.**
+## Important considerations / troubleshooting
+*  When making any changes to it, make sure to reload vscode for the changes to take effect.
+* if there's a syntax problem, it will not work at all. Try using a linter (like http://www.yamllint.com/) to see if your YAML is correct.
