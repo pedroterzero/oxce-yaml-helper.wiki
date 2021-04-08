@@ -35,7 +35,7 @@ Examples of stringTypes: https://github.com/pedroterzero/oxce-yaml-helper/blob/m
 
 ### typeLinks
 
-`typeLinks` link references to a definition. In the example, `globalVariables.baseConstructionUnlockResearch` is linked to `research`. This means that the linker checks that the provided reference should be a research item. This means that the checker will check that a wrong reference (like an item, or a soldier) is not passed in.
+`typeLinks` link references to a definition. In the example, `globalVariables.baseConstructionUnlockResearch` is linked to `research`. This means that the linker checks that the provided reference should be a `research` item. This means that the checker will check that a wrong reference (like an `item`, or a `soldier`) is not passed in by accident.
 Also, this makes it so that the autocomplete provides the correct suggestions (it will only provide `research` suggestions for when typing in`baseConstructionUnlockResearch` and nothing else)
 
 Examples of typeLinks: https://github.com/pedroterzero/oxce-yaml-helper/blob/main/src/definitions/typeLinks.ts#L8 
