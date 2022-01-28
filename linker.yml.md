@@ -12,6 +12,8 @@ config:
   builtinTypes:
     battleScripts.commands[].variable:
       - spawnUnit
+  ignoreTypes:
+    - foo.bar
   stringTypes:
     - covertOperations.failureDescription
   typeLinks:
@@ -26,6 +28,12 @@ Name the file `linker.yml` and drop it in the mod 'root' folder, i.e. the same f
 `builtinTypes` are types that are hardcoded in OXCE (c++ code) and cannot be read from vanilla `.rul` files. They can be added here so they don't trigger warnings.
 
 More examples of builtinTypes: https://github.com/pedroterzero/oxce-yaml-helper/blob/main/src/definitions/builtinTypes.ts#L64
+
+### ignoreTypes
+
+`ignoreTypes` are types that simply should not be checked for whatever reason. Scripts are one example of this. I could probably wildcard these, but just to be on the safe side, I blacklist them manually
+
+Examples of ignoreTypes: https://github.com/pedroterzero/oxce-yaml-helper/blob/main/src/definitions/ignoreTypes.ts#L1
 
 ### stringTypes
 
