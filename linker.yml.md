@@ -9,6 +9,11 @@ Here is an example config file:
 ```yml
 # linker.yml
 config:
+  definitionNameKeys:
+    covertOperations:
+      - name
+  globalVariables:
+    - reputationLevels
   builtinTypes:
     battleScripts.commands[].variable:
       - spawnUnit
@@ -26,6 +31,16 @@ config:
 ```
 
 Name the file `linker.yml` and drop it in the mod 'root' folder, i.e. the same folder as `metadata.yml`.
+
+### definitionNameKeys
+`definitionNameKeys` are definitions where `type:` does not specify the name of the definitions. For most definitions, `type:` is the field defining this. This allows to override it, or even add multiple in some cases.
+
+More examples of `definitionNameKeys` (internally called `typePropertyHints`): https://github.com/pedroterzero/oxce-yaml-helper/blob/main/src/typedProperties.ts#L55
+
+### globalVariables
+`globalVariables` are variables that do not fall under another parent in the hierarchy (like `items:`) for example. These need a bit of special treatment by the linker for some historic reasons, so specify them here to prevent problems.
+
+More examples of `globalVariables`: https://github.com/pedroterzero/oxce-yaml-helper/blob/main/src/typedProperties.ts#L101
 
 ### builtinTypes
 
